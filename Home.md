@@ -3,6 +3,6 @@
 
 # Ajinkya Babar
 
-> 03 September 1993 >
-> UI Developer >
+> 03 September 1993 <
+> UI Developer <
 > Pune >
